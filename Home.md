@@ -1,7 +1,9 @@
 ### Team Members
-* Leonardo Baldin, 209653, https://github.com/Baldomo
-* Pauline Caldonazzo, 209201, https://github.com/paulinecaldonazzo
-* Juri Micheli, 202144, https://github.com/JuriMicheli
+| Name               | Matricola | Github profile                               |
+| ------------------ | --------- | -------------------------------------------- |
+| Leonardo Baldin    | `209653`  | [Link](https://github.com/Baldomo)           |
+| Pauline Caldonazzo | `209201`  | [Link](https://github.com/paulinecaldonazzo) |
+| Juri Micheli       | `202144`  | [Link](https://github.com/JuriMicheli)       |
 
 ### Project Idea
 Bakeka è una web app nata con l’intenzione di facilitare gli utenti nella ricerca di diverse tipologie di bacheche presenti sul territorio.
