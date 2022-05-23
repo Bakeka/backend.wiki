@@ -22,37 +22,28 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * Apiary:
 
 ### Organizzazione repository
-//commentare cartelle principali repo
-* 
+* I repository sono divisi in fronted e backend, entrambi pubblici con licenza AGPL-3.0;
+* Il branch Master è il principale, mentre lo sviluppo avviene sul canale dev.
 
 ### Strategia di branching
-* master per cliente finale in cui provare la demo ogni fine sprint, dev per mantenere il branch di development da cui derivare i branch per ogni task. Branch database per tutta la parte relativa a mongodb e mongoose
+*"Feature branching" è stata la strategia scelta per aggiungere funzionalità al software;
+*Ogni task o user story, se limitata, viene assegnata ad un membro del gruppo e avrà un suo branch che confluirà poi nel branch dev;
+*Ogni fine sprint viene effettuato il merge del branch dev in Master, dopo aver effettuato il testing, per fornire una demo funzionante al cliente;
+*Branch database per tutta la parte relativa a mongodb e mongoose.
 
 ### Product backlog: 
 * https://docs.google.com/document/d/1vhAerEAUshKSPwWXPdFabuaBJue64MRFivzyLB_ACuw/edit?usp=sharing
 
 ### Definizione di "Done"
-* l'utente finale ha accettato le user story
-* Code reviewed
-* Acceptance criteria met
-* Functional tests passed
-* Non-Functional requirements met
-* 
-
-Integrated into a clean build
-Promoted to higher level environment
-Automated regression tests pass
-Feature level functional tests passed
-Meets compliance requirements
-Functionality documented in necessary user user documentation
-Copertura Unit Test minimo 85%
-Code review da parte di un altro sviluppatore
-Codice integrato frequentemente
-Test di accettazione eseguiti senza errori
-Documentazione tecnica e funzionale per il manuale utente
+* l'utente finale verifica e conferma la correttezza delle user story;
+* il codice viene revisionato in modo reciproco da ogni membro del gruppo;
+* standard qualitativi e tecnologici competitivi;
+* design full-responsive che permetta la fruizione da qualsiasi dispositivo;
+* documentazione del sw completa e revisionata;
+* il codice è commentato adeguatamente ed eventuali bug ben documentati;
 
 ### Goal
-* Product Owner: demo funzionante in cui è possibile navigare la mappa e filtrare i poi, visualizzazione e navigazione della mappa e voglio poter inserire una bacheca dopo aver scanerizzato il qr code (?)
+Product Owner: demo funzionante in cui è possibile navigare la mappa e filtrare i POI, visualizzazione e navigazione della mappa e voglio poter inserire una bacheca dopo aver scannerizzato il qr code (?)
 * Development Team: predisporre un database prepopolato, inserimento punti di bacheche di default per dare un’idea all’utente, voglio soddisfare i bisogni del cliente, costruire backend monolitico -> specificare meglio, finalizzare l’estetica del front end dello sprint 1 e consegnare prodotto funzionante
 
 ### Sprint Planning: 
