@@ -26,10 +26,10 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * Il branch Master è il principale, mentre lo sviluppo avviene sul canale dev.
 
 ### Strategia di branching
-*"Feature branching" è stata la strategia scelta per aggiungere funzionalità al software;
-*Ogni task o user story, se limitata, viene assegnata ad un membro del gruppo e avrà un suo branch che confluirà poi nel branch dev;
-*Ogni fine sprint viene effettuato il merge del branch dev in Master, dopo aver effettuato il testing, per fornire una demo funzionante al cliente;
-*Branch database per tutta la parte relativa a mongodb e mongoose.
+* "Feature branching" è stata la strategia scelta per aggiungere funzionalità al software;
+* Ogni task o user story, se limitata, viene assegnata ad un membro del gruppo e avrà un suo branch che confluirà poi nel branch dev;
+* Ogni fine sprint viene effettuato il merge del branch dev in Master, dopo aver effettuato il testing, per fornire una demo funzionante al cliente;
+* Branch database per tutta la parte relativa a mongodb e mongoose.
 
 ### Product backlog: 
 * https://docs.google.com/document/d/1vhAerEAUshKSPwWXPdFabuaBJue64MRFivzyLB_ACuw/edit?usp=sharing
