@@ -19,8 +19,6 @@ Links:
 
 * Apiary:
 
-* Heroku:
-
 * Altro: ....
 
 Organizzazione repository: //commentare cartelle principali repo
