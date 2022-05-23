@@ -19,13 +19,11 @@ Links:
 
 * Apiary:
 
-* Altro: ....
-
 Organizzazione repository: //commentare cartelle principali repo
 * 
 
-Strategia di branching: //strategia branching utilizzata
-* master per cliente finale in cui provare la demo ogni fine sprint, dev per mantenere il branch di development da cui derivare i branch per ogni task.
+Strategia di branching: 
+* master per cliente finale in cui provare la demo ogni fine sprint, dev per mantenere il branch di development da cui derivare i branch per ogni task. Branch database per tutta la parte relativa a mongodb e mongoose
 
 Product backlog: 
 * https://docs.google.com/document/d/1vhAerEAUshKSPwWXPdFabuaBJue64MRFivzyLB_ACuw/edit?usp=sharing
