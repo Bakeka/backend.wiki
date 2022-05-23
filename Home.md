@@ -12,7 +12,10 @@ Le bacheche saranno presentate sotto forma di POI all’interno di una mappa, ca
 Attraverso la legenda e il colore associato ad ogni tipologia sarà possibile identificare la categoria di ogni POI e cliccando su di esso si aprirà un pannello laterale con le informazioni riguardanti la bacheca selezionata.
 Nella visualizzazione della mappa verranno mostrate tutte le bacheche nella zona impostata dall’utente, tramite ricerca o trascinamento. Attivando la geolocalizzazione del dispositivo in uso sarà possibile impostare automaticamente la visualizzazione della mappa nella posizione dello stesso.
 Tramite un pulsante sarà possibile applicare filtri alla visualizzazione mappa, che permetteranno di rimuovere bacheche in base a requisiti specifici.
-Inizialmente l’inserimento di queste sarà effettuato attraverso la scansione di un QR-Code identificativo univoco pregenerato in-house, con la successiva intenzione di aprire questo processo anche agli utenti. I dati di ogni bacheca verranno inseriti e confermati attraverso la scansione dei suddetti QR-Code, sfruttando il geoposizionamento del dispositivo scansionatore per impostare in automatico la posizione della bacheca (richiedendo l’attivazione gps nel caso in cui non sia già abilitata) e accompagnando l’utente attraverso un rapido sondaggio fine a reperire le informazioni essenziali su di essa, quali: lo scopo di quella bacheca, materiale di cui è fatta, la sua accessibilità e l’area di influenza. Durante la compilazione sarà sempre possibile tornare alle domande precedenti e cambiare scelta. Spostarsi alla domanda successiva necessiterà della semplice selezione di una risposta. Conclusa la compilazione e confermando il tutto, la bacheca verrà aggiunta al sistema (o aggiornata se già esistente) e infine visualizzata sulla mappa.
+
+Inizialmente l’inserimento di queste sarà effettuato attraverso la scansione di un QR-Code identificativo univoco pregenerato in-house, con la successiva intenzione di aprire questo processo anche agli utenti. I dati di ogni bacheca verranno inseriti e confermati attraverso la scansione dei suddetti QR-Code, sfruttando il geoposizionamento del dispositivo scansionatore per impostare in automatico la posizione della bacheca (richiedendo l’attivazione gps nel caso in cui non sia già abilitata) e accompagnando l’utente attraverso un rapido sondaggio fine a reperire le informazioni essenziali su di essa, quali: lo scopo di quella bacheca, materiale di cui è fatta, la sua accessibilità e l’area di influenza. 
+
+Durante la compilazione sarà sempre possibile tornare alle domande precedenti e cambiare scelta. Spostarsi alla domanda successiva necessiterà della semplice selezione di una risposta. Conclusa la compilazione e confermando il tutto, la bacheca verrà aggiunta al sistema (o aggiornata se già esistente) e infine visualizzata sulla mappa.
 Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione del QR-Code, previa registrazione al servizio e autenticazione effettuata, ma sarà comunque necessario trovarsi nei pressi della bacheca, poiché la posizione del dispositivo verrà associata ad essa.
 
 ### Links
@@ -43,8 +46,8 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * Ogni fine sprint viene effettuato il merge del branch dev in Master, dopo aver effettuato il testing, per fornire una demo funzionante al cliente;
 * Branch database per tutta la parte relativa a mongodb e mongoose.
 
-### Product backlog: 
-* https://docs.google.com/document/d/1vhAerEAUshKSPwWXPdFabuaBJue64MRFivzyLB_ACuw/edit?usp=sharing
+### Product backlog
+> [Shared document - backlog](https://docs.google.com/document/d/1vhAerEAUshKSPwWXPdFabuaBJue64MRFivzyLB_ACuw/edit?usp=sharing)
 
 ### Definizione di "Done"
 * l'utente finale verifica e conferma la correttezza delle user story;
@@ -54,7 +57,6 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * documentazione del sw completa e revisionata;
 * il codice è commentato adeguatamente ed eventuali bug ben documentati;
 
-#SEZIONE SPRINT #1
 ### Goal Sprint #1
 Product Owner:
 * demo funzionante in cui è possibile navigare la mappa e filtrare i POI
@@ -68,8 +70,9 @@ Development Team:
 * costruire backend monolitico
 * finalizzare l’estetica del front end dello sprint 1
 
-### Sprint Planning: 
-* https://docs.google.com/spreadsheets/d/1U7aMqChTj2nxwNji1Uhi6JJWXTXWT_i5FyyrhzUkZQA/edit?usp=sharing
+### Sprint Planning
+> [Shared document - planning](https://docs.google.com/spreadsheets/d/1U7aMqChTj2nxwNji1Uhi6JJWXTXWT_i5FyyrhzUkZQA/edit?usp=sharing)
+
 Aspetti rilevanti del meeting:
 * scelta delle tecnologie da utilizzare: Preact TS, WindiCSS, Vite, Express, Leaflet (OSM), Node 18+, yarn
 * essendo in periodo pre-esami e avendo componenti del gruppo lavoratori si è deciso di non effettuare i meeting giornalmente, ma ogni tre giorni, mantenendo comunque un continuo dialogo tramite telegram;
@@ -78,7 +81,7 @@ Aspetti rilevanti del meeting:
 * calcolo del tempo disponibile per ogni componente del gruppo, quantificazione e suddivisione delle user story in task e assegnazione di massima delle task tra i membri del gruppo e negli sprint;
 
 ### Test cases
-* https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing
+> [Shared document - test cases](https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing)
 
 ### Sprint review
 Aspetti rilevanti del meeting:
