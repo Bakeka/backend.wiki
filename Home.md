@@ -20,12 +20,22 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
   * Frontend: https://github.com/Bakeka/frontend
   * Backend: https://github.com/Bakeka/backend
 
-* Apiary:
+* Documentazione API: [bakeka.leonardobaldin.me/docs](https://bakeka.leonardobaldin.me/docs)
 
-#SEZIONE GENERALE
 ### Organizzazione repository
 * I repository sono divisi in fronted e backend, entrambi pubblici con licenza AGPL-3.0. La scelta di dividere i due repository è stata effettuata  per comodità di branching e per evitare possibili interferenze tra tecnologie che, per quanto entrambe basate su node.js, sono differenti;
 * Il branch Master è il principale, mentre lo sviluppo avviene sul canale dev.
+
+```shell
+📂 src                  # Codice sorgente
+  📂 api                # Inizializzazione endpoint e controller
+  📂 entities           # Entità e tipi Enum
+⚙️ bakeka.config.json   # Configurazione del backend
+📄 Dockerfile           # Container di build ed esecuzione del backend
+📄 docker-compose.yml   # Creazione dello stack di servizi
+📄 package.json         # Dipendeze, metadati e script di sviluppo
+
+```
 
 ### Strategia di branching
 * "Feature branching" è stata la strategia scelta per aggiungere funzionalità al software;
