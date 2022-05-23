@@ -1,9 +1,9 @@
-Team Members:
+### Team Members
 * Leonardo Baldin, 209653, https://github.com/Baldomo
 * Pauline Caldonazzo, 209201, https://github.com/paulinecaldonazzo
 * Juri Micheli, 202144, https://github.com/JuriMicheli
 
-### Project Idea:
+### Project Idea
 Bakeka è una web app nata con l’intenzione di facilitare gli utenti nella ricerca di diverse tipologie di bacheche presenti sul territorio.
 Le bacheche saranno presentate sotto forma di POI all’interno di una mappa, catalogate in tipologie di appartenenza e in base a diversi attributi delle stesse.
 Attraverso la legenda e il colore associato ad ogni tipologia sarà possibile identificare la categoria di ogni POI e cliccando su di esso si aprirà un pannello laterale con le informazioni riguardanti la bacheca selezionata.
@@ -12,45 +12,46 @@ Tramite un pulsante sarà possibile applicare filtri alla visualizzazione mappa,
 Inizialmente l’inserimento di queste sarà effettuato attraverso la scansione di un QR-Code identificativo univoco pregenerato in-house, con la successiva intenzione di aprire questo processo anche agli utenti. I dati di ogni bacheca verranno inseriti e confermati attraverso la scansione dei suddetti QR-Code, sfruttando il geoposizionamento del dispositivo scansionatore per impostare in automatico la posizione della bacheca (richiedendo l’attivazione gps nel caso in cui non sia già abilitata) e accompagnando l’utente attraverso un rapido sondaggio fine a reperire le informazioni essenziali su di essa, quali: lo scopo di quella bacheca, materiale di cui è fatta, la sua accessibilità e l’area di influenza. Durante la compilazione sarà sempre possibile tornare alle domande precedenti e cambiare scelta. Spostarsi alla domanda successiva necessiterà della semplice selezione di una risposta. Conclusa la compilazione e confermando il tutto, la bacheca verrà aggiunta al sistema (o aggiornata se già esistente) e infine visualizzata sulla mappa.
 Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione del QR-Code, previa registrazione al servizio e autenticazione effettuata, ma sarà comunque necessario trovarsi nei pressi della bacheca, poiché la posizione del dispositivo verrà associata ad essa.
 
-### Links: 
+### Links
 * Github repository:
   * Frontend: https://github.com/Bakeka/frontend
   * Backend: https://github.com/Bakeka/backend
 
 * Apiary:
 
-### Organizzazione repository: 
+### Organizzazione repository
 //commentare cartelle principali repo
 * 
 
-### Strategia di branching: 
+### Strategia di branching
 * master per cliente finale in cui provare la demo ogni fine sprint, dev per mantenere il branch di development da cui derivare i branch per ogni task. Branch database per tutta la parte relativa a mongodb e mongoose
 
 ### Product backlog: 
 * https://docs.google.com/document/d/1vhAerEAUshKSPwWXPdFabuaBJue64MRFivzyLB_ACuw/edit?usp=sharing
 
-### Definizione di "Done":
+### Definizione di "Done"
 * 
 
-### Goal:
+### Goal
 * Product Owner: demo funzionante in cui è possibile navigare la mappa e filtrare i poi, visualizzazione e navigazione della mappa e voglio poter inserire una bacheca dopo aver scanerizzato il qr code (?)
 * Development Team: predisporre un database prepopolato, inserimento punti di bacheche di default per dare un’idea all’utente, voglio soddisfare i bisogni del cliente, costruire backend monolitico -> specificare meglio, finalizzare l’estetica del front end dello sprint 1 e consegnare prodotto funzionante
 
-### Sprint Planning: //commenatre aspetti rilevanti del meeting
+### Sprint Planning: 
+//commentare aspetti rilevanti del meeting
 * https://docs.google.com/spreadsheets/d/1U7aMqChTj2nxwNji1Uhi6JJWXTXWT_i5FyyrhzUkZQA/edit?usp=sharing
 
-### Test cases: 
+### Test cases
 * 
 
-### Sprint review: 
+### Sprint review
 // commentare aspetti rilevanti del meeting e discussione successiva
 * 
 
-### Product backlog refinement: 
+### Product backlog refinement
 //commentare aspetti rilevanti del meeting e varazione al product backlog
 * 
 
-### Sprint retrospecting: 
+### Sprint retrospecting
 //commentare conclusioni del meeting, cosa ha funzionato e cosa no
 * 
 
