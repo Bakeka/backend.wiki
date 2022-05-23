@@ -1,3 +1,4 @@
+# SEZIONE INTRODUTTIVA
 ### Team Members
 | Name               | Matricola | Github profile                               |
 | ------------------ | --------- | -------------------------------------------- |
@@ -21,8 +22,9 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 
 * Apiary:
 
+#SEZIONE GENERALE
 ### Organizzazione repository
-* I repository sono divisi in fronted e backend, entrambi pubblici con licenza AGPL-3.0;
+* I repository sono divisi in fronted e backend, entrambi pubblici con licenza AGPL-3.0. La scelta di dividere i due repository è stata effettuata  per comodità di branching e per evitare possibili interferenze tra tecnologie che, per quanto entrambe basate su node.js, sono differenti;
 * Il branch Master è il principale, mentre lo sviluppo avviene sul canale dev.
 
 ### Strategia di branching
@@ -42,6 +44,7 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * documentazione del sw completa e revisionata;
 * il codice è commentato adeguatamente ed eventuali bug ben documentati;
 
+#SEZIONE SPRINT #1
 ### Goal Sprint #1
 Product Owner:
 * demo funzionante in cui è possibile navigare la mappa e filtrare i POI
@@ -57,22 +60,30 @@ Development Team:
 
 ### Sprint Planning: 
 * https://docs.google.com/spreadsheets/d/1U7aMqChTj2nxwNji1Uhi6JJWXTXWT_i5FyyrhzUkZQA/edit?usp=sharing
-Aspetti rilevanti dei meeting:
-* asdasda
+Aspetti rilevanti del meeting:
+* scelta delle tecnologie da utilizzare: Preact TS, WindiCSS, Vite, Express, Leaflet (OSM), Node 18+, yarn
+* essendo in periodo pre-esami e avendo componenti del gruppo lavoratori si è deciso di non effettuare i meeting giornalmente, ma ogni tre giorni, mantenendo comunque un continuo dialogo tramite telegram;
+* suddivisione dello sprint in 3 giorni, intesi non come singole giornate, ma come giornate lavorative spalmate sulla durata dello sprint;
+* scelta di telegram come strumento coordinativo e comunicativo in quanto rapido, funzionale e con feature utili allo scopo;
+* calcolo del tempo disponibile per ogni componente del gruppo, quantificazione e suddivisione delle user story in task e assegnazione di massima delle task tra i membri del gruppo e negli sprint;
 
 ### Test cases
 * https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing
 
 ### Sprint review
-// Commentare aspetti rilevanti del meeting: demo e discussione successiva
-* 
+Aspetti rilevanti del meeting:
+Purtroppo lo sprint non si è concluso secondo le aspettative, e per quanto possibile è stata fatta una review basata sul solo frontend e sul backend, prevendo le future modifiche. Il resoconto del meeting riporta che la direzione è quella corretta. 
 
 ### Product backlog refinement
-//Commentare aspetti rilevanti del meeting e variazioni al product backlog
+Aspetti rilevanti del meeting:
+* il PB non ha subito variazioni durante lo sprint, anche questo ha portato ad avere una demo non funzionante in quanto le user story non sono state portate a termine;
 
 ### Sprint retrospecting
-//Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
-* 
+Aspetti rilevanti del meeting:
+* L'utilizzo di tecnologie nuove per il gruppo ha compromesso le stime effettuate, in quanto ci si è trovati ad affrontare molte più problematiche di quelle preventivate;
+* La comunicazione era repentina e veloce grazie a telegram, che ha facilitato lo sbloccarsi di alcune fasi;
+* Le disponibilità di tempo dei membri del team non sempre potevano essere simultanee, e questo ha portato ad un prolungarsi delle tempistiche del progetto;
+* Particolarmente complesso è stato il primo approccio con tutta la documentazione richiesta, in quanto ha occupato molto del tempo che si pensava di dedicare allo sviluppo del codice, soprattutto per un progetto di ridotte dimensioni come questo;
 
 
 
