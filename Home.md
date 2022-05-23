@@ -41,7 +41,7 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * https://docs.google.com/spreadsheets/d/1U7aMqChTj2nxwNji1Uhi6JJWXTXWT_i5FyyrhzUkZQA/edit?usp=sharing
 
 ### Test cases
-* 
+* https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing
 
 ### Sprint review
 // commentare aspetti rilevanti del meeting e discussione successiva
