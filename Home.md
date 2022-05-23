@@ -32,7 +32,24 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * https://docs.google.com/document/d/1vhAerEAUshKSPwWXPdFabuaBJue64MRFivzyLB_ACuw/edit?usp=sharing
 
 ### Definizione di "Done"
+* l'utente finale ha accettato le user story
+* Code reviewed
+* Acceptance criteria met
+* Functional tests passed
+* Non-Functional requirements met
 * 
+
+Integrated into a clean build
+Promoted to higher level environment
+Automated regression tests pass
+Feature level functional tests passed
+Meets compliance requirements
+Functionality documented in necessary user user documentation
+Copertura Unit Test minimo 85%
+Code review da parte di un altro sviluppatore
+Codice integrato frequentemente
+Test di accettazione eseguiti senza errori
+Documentazione tecnica e funzionale per il manuale utente
 
 ### Goal
 * Product Owner: demo funzionante in cui è possibile navigare la mappa e filtrare i poi, visualizzazione e navigazione della mappa e voglio poter inserire una bacheca dopo aver scanerizzato il qr code (?)
