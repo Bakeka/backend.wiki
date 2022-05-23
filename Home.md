@@ -42,9 +42,18 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * documentazione del sw completa e revisionata;
 * il codice è commentato adeguatamente ed eventuali bug ben documentati;
 
-### Goal
-Product Owner: demo funzionante in cui è possibile navigare la mappa e filtrare i POI, visualizzazione e navigazione della mappa e voglio poter inserire una bacheca dopo aver scannerizzato il qr code (?)
-* Development Team: predisporre un database prepopolato, inserimento punti di bacheche di default per dare un’idea all’utente, voglio soddisfare i bisogni del cliente, costruire backend monolitico -> specificare meglio, finalizzare l’estetica del front end dello sprint 1 e consegnare prodotto funzionante
+### Goal Sprint #1
+Product Owner:
+* demo funzionante in cui è possibile navigare la mappa e filtrare i POI
+* visualizzazione e navigazione della mappa
+* possibilità di inserimento di una bacheca dopo aver scannerizzato il qr code
+
+Development Team: 
+* predisposizione di un database prepopolato
+* pre-inserimento di bacheche per rendere la demo untilizzabile
+* soddisfare i bisogni del cliente
+* costruire backend monolitico
+* finalizzare l’estetica del front end dello sprint 1
 
 ### Sprint Planning: 
 //commentare aspetti rilevanti del meeting
