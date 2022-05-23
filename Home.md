@@ -56,25 +56,23 @@ Development Team:
 * finalizzare l’estetica del front end dello sprint 1
 
 ### Sprint Planning: 
-//commentare aspetti rilevanti del meeting
 * https://docs.google.com/spreadsheets/d/1U7aMqChTj2nxwNji1Uhi6JJWXTXWT_i5FyyrhzUkZQA/edit?usp=sharing
+Aspetti rilevanti dei meeting:
+* asdasda
 
 ### Test cases
 * https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing
 
 ### Sprint review
-// commentare aspetti rilevanti del meeting e discussione successiva
+// Commentare aspetti rilevanti del meeting: demo e discussione successiva
 * 
 
 ### Product backlog refinement
-//commentare aspetti rilevanti del meeting e varazione al product backlog
-* 
+//Commentare aspetti rilevanti del meeting e variazioni al product backlog
 
 ### Sprint retrospecting
-//commentare conclusioni del meeting, cosa ha funzionato e cosa no
+//Commentare conclusioni del meeting, cosa ha funzionato, cosa no, adozione di pratiche “agile”, dinamiche di gruppo, spunti per il prossimo sprint, etc.
 * 
-
-
 
 
 
