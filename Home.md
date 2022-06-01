@@ -126,7 +126,7 @@ Aspetti rilevanti del meeting:
 
 ### Product backlog refinement
 Aspetti rilevanti del meeting:
-* 
+* il product backlog è stato aggiornato modificando le stime per le user story ancora da implementare 
 
 ### Sprint retrospecting
 Aspetti rilevanti del meeting:
