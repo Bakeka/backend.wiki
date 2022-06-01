@@ -57,7 +57,8 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * documentazione del sw completa e revisionata;
 * il codice è commentato adeguatamente ed eventuali bug ben documentati;
 
-### Goal Sprint #1
+#Sprint #1
+### Goals
 Product Owner:
 * demo funzionante in cui è possibile navigare la mappa e filtrare i POI
 * visualizzazione e navigazione della mappa
@@ -65,7 +66,7 @@ Product Owner:
 
 Development Team: 
 * predisposizione di un database prepopolato
-* pre-inserimento di bacheche per rendere la demo untilizzabile
+* pre-inserimento di bacheche per rendere la demo utilizzabile
 * soddisfare i bisogni del cliente
 * costruire backend monolitico
 * finalizzare l’estetica del front end dello sprint 1
@@ -98,5 +99,37 @@ Aspetti rilevanti del meeting:
 * Le disponibilità di tempo dei membri del team non sempre potevano essere simultanee, e questo ha portato ad un prolungarsi delle tempistiche del progetto;
 * Particolarmente complesso è stato il primo approccio con tutta la documentazione richiesta, in quanto ha occupato molto del tempo che si pensava di dedicare allo sviluppo del codice, soprattutto per un progetto di ridotte dimensioni come questo;
 
+#Sprint #2
+### Goals
+Product Owner:
+* demo funzionante in cui è possibile navigare la mappa e filtrare i POI
+* possibilità di inserimento di una bacheca dopo aver scannerizzato il qr code e modifica della stessa
+
+Development Team: 
+* concludere user stories rimaste in sospeso dallo sprint precedente
+* focalizzazione sul rendere la demo funzionante e performante
+* rendere la UI gradevole all'utente
+
+### Sprint Planning
+> [Shared document - planning](https://docs.google.com/spreadsheets/d/1I4PfeRItQ9vRpmIAvYX5M3lXGrVg0IVrBl5BgGMmIvU/edit?usp=sharing)
+
+Aspetti rilevanti del meeting:
+* scelta e rivalutazione delle user stories da sviluppare nello sprint 2
+* calcolo del tempo disponibile per ogni componente del gruppo, quantificazione e suddivisione delle user story in task e integrazione delle task precedenti
+
+### Test cases
+> [Shared document - test cases](https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing)
+
+### Sprint review
+Aspetti rilevanti del meeting:
+*
+
+### Product backlog refinement
+Aspetti rilevanti del meeting:
+* 
+
+### Sprint retrospecting
+Aspetti rilevanti del meeting:
+* 
 
 
