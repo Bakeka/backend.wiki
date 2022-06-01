@@ -119,6 +119,8 @@ Aspetti rilevanti del meeting:
 
 ### Test cases
 > [Shared document - test cases](https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing)
+Il testing è stato implementato attraverso diverse metodologie:
+*Human testing: Ogni componente del gruppo, a turno, ha revisionato il codice degli altri, referendo eventuali modifiche e/o migliorie al proprietario della task. Successivamente, utilizzando la stessa metodologia, è stata testata la demo del software, segnalando i bug trovati agli altri compopnenti del gruppo.
 
 ### Sprint review
 Aspetti rilevanti del meeting:
