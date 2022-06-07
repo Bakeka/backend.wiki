@@ -120,6 +120,7 @@ Aspetti rilevanti del meeting:
 
 ### Test cases
 > [Shared document - test cases](https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing)
+
 Il testing è stato implementato attraverso la metodologia del "Human testing": Ogni componente del gruppo, a turno, ha revisionato il codice degli altri, referendo eventuali modifiche e/o migliorie al proprietario della task. Successivamente, utilizzando la stessa metodologia, è stata testata la demo del software, segnalando i bug trovati agli altri componenti del gruppo.
 
 ### Sprint review
@@ -133,6 +134,17 @@ Aspetti rilevanti del meeting:
 
 ### Sprint retrospecting
 Aspetti rilevanti del meeting:
-* 
+* le performance del gruppo sono migliorate in questo secondo sprint, soprattutto anche alla miglior conoscenza dei linguaggi, che comunque è stata la maggior difficoltà
+* altra difficoltà è stato il reperimento di tempo, avvicinandosi al periodo di esame e mantenendo gli impegni extra-universitari, i componenti del gruppo hanno potuto allocare meno spazio al progetto rispetto allo sprint 1
+* date le varie difficoltà, di cui le precedenti sono rilevanti esempi, si è parzialmente riusciti a terminare le task rimaste dallo sprint 1, ma non ad implementare tutte quelle inizialmente previste
+* la gestione degli utenti è stata spostata ai prossimi sprint, successivamente all'aver fixato e reso stabile l'attuale demo
 
+# Sezione finale
 
+### Stack tecnologico
+* Typescript -> 4.7.3
+* Node.js -> 18+
+* Preact TS -> 10.7.3
+* Vite -> 2.9.10
+* leaflet (OpenStreetMaps) -> 1.8.0
+* yarn & pnpm
