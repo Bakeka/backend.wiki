@@ -104,11 +104,13 @@ Aspetti rilevanti del meeting:
 Product Owner:
 * demo funzionante in cui è possibile navigare la mappa e filtrare i POI
 * possibilità di inserimento di una bacheca dopo aver scannerizzato il qr code e modifica della stessa
+* 
 
 Development Team: 
 * concludere user stories rimaste in sospeso dallo sprint precedente
 * focalizzazione sul rendere la demo funzionante e performante
 * rendere la UI gradevole all'utente
+* pagina di inserimento bacheca responsive 
 
 ### Sprint Planning
 > [Shared document - planning](https://docs.google.com/spreadsheets/d/1I4PfeRItQ9vRpmIAvYX5M3lXGrVg0IVrBl5BgGMmIvU/edit?usp=sharing)
