@@ -152,6 +152,11 @@ Aspetti rilevanti del meeting:
 * MongoDB
 * yarn & pnpm
 
+### Diagramma in
+![diagram](https://user-images.githubusercontent.com/58253734/172490510-d3a706fe-f67b-42b9-8271-c6acde60409f.png)
+frastrutturale
+
+
 ### CI/CD
 Non abbiamo ritenuto necessario implementare i test da collegare poi con Heroku poichè eseguiamo il deploy su server dedicato tramite Docker compose e Ansible.
 
