@@ -57,7 +57,7 @@ Infine, sarà possibile aggiungere una bacheca anche senza la scannerizzazione d
 * documentazione del sw completa e revisionata;
 * il codice è commentato adeguatamente ed eventuali bug ben documentati;
 
-#Sprint #1
+# Sprint #1
 ### Goals
 Product Owner:
 * demo funzionante in cui è possibile navigare la mappa e filtrare i POI
@@ -99,7 +99,7 @@ Aspetti rilevanti del meeting:
 * Le disponibilità di tempo dei membri del team non sempre potevano essere simultanee, e questo ha portato ad un prolungarsi delle tempistiche del progetto;
 * Particolarmente complesso è stato il primo approccio con tutta la documentazione richiesta, in quanto ha occupato molto del tempo che si pensava di dedicare allo sviluppo del codice, soprattutto per un progetto di ridotte dimensioni come questo;
 
-#Sprint #2
+# Sprint #2
 ### Goals
 Product Owner:
 * demo funzionante in cui è possibile navigare la mappa e filtrare i POI
@@ -148,3 +148,7 @@ Aspetti rilevanti del meeting:
 * Vite -> 2.9.10
 * leaflet (OpenStreetMaps) -> 1.8.0
 * yarn & pnpm
+
+### CI/CD
+
+### Conclusioni
