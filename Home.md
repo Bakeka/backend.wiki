@@ -103,8 +103,7 @@ Aspetti rilevanti del meeting:
 ### Goals
 Product Owner:
 * demo funzionante in cui è possibile navigare la mappa e filtrare i POI
-* possibilità di inserimento di una bacheca dopo aver scannerizzato il qr code e modifica della stessa
-* 
+* possibilità di inserimento di una bacheca dopo aver scannerizzato il qr code e aggiornamento della stessa
 
 Development Team: 
 * concludere user stories rimaste in sospeso dallo sprint precedente
@@ -121,12 +120,12 @@ Aspetti rilevanti del meeting:
 
 ### Test cases
 > [Shared document - test cases](https://docs.google.com/spreadsheets/d/1BnPiTuAjhoXw3ZZU5BuAV1GB7V8IC18BSAqKpiSUjUU/edit?usp=sharing)
-Il testing è stato implementato attraverso diverse metodologie:
-*Human testing: Ogni componente del gruppo, a turno, ha revisionato il codice degli altri, referendo eventuali modifiche e/o migliorie al proprietario della task. Successivamente, utilizzando la stessa metodologia, è stata testata la demo del software, segnalando i bug trovati agli altri compopnenti del gruppo.
+Il testing è stato implementato attraverso la metodologia del "Human testing": Ogni componente del gruppo, a turno, ha revisionato il codice degli altri, referendo eventuali modifiche e/o migliorie al proprietario della task. Successivamente, utilizzando la stessa metodologia, è stata testata la demo del software, segnalando i bug trovati agli altri componenti del gruppo.
 
 ### Sprint review
 Aspetti rilevanti del meeting:
-*
+* la demo è funzionante e piacevole all'utente
+* la demo presenta ancora dei bug che, in base alla priorità, si è deciso di risolvere negli sprint successivi
 
 ### Product backlog refinement
 Aspetti rilevanti del meeting:
