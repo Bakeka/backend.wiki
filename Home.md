@@ -146,9 +146,14 @@ Aspetti rilevanti del meeting:
 * Node.js -> 18+
 * Preact TS -> 10.7.3
 * Vite -> 2.9.10
+* WindiCSS -> 3.5.4
 * leaflet (OpenStreetMaps) -> 1.8.0
+* MongoDB
 * yarn & pnpm
 
 ### CI/CD
+Non abbiamo ritenuto necessario implementare i test da collegare poi con Heroku poichè eseguiamo il deploy su server dedicato tramite Docker compose e Ansible.
 
 ### Conclusioni
+Il progetto è stato più complesso e articolato di quanto ci aspettassimo inizialmente, utilizzando molto più tempo e risorse di quanto preventivato. Per quanto buona parte di questi rallentamenti dipendano dalla scelta delle tecnologie utilizzate non possiamo rinnegarla; infatti sfruttare questo progetto per imparare tutta una serie di nuove tecnologie è stata un'occasione formativa utile ed interessante, anche se avrebbe necessitato di più tempo. Imparare a conoscersi e coordinarsi è stata un'altra parte decisamente time-consuming, che in un ambiente lavorativo normale avrebbe occupato ben più di due settimane.
+Nel complesso riconosciamo che il progetto sarebbe potuto, idealmente, andare meglio, ma ci riteniamo soddisfatti del prototipo proposto e degli obiettivi raggiunti, soprattutto alla luce dell'effort personale richiesto.
